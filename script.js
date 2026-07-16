@@ -197,8 +197,14 @@
      Files are fetched at runtime and cached. Missing keys fall back to English,
      so a partial translation never breaks the page. */
   var I18N_DIR = BASE + "i18n/";
-  var LANGUAGES = [{ code: "en", label: "English", dir: "ltr" }];
-  var TRANSLATIONS = {};   // code -> { key: value }, filled on demand
+  var bundledI18n = window.KBKX_I18N || null;
+  var LANGUAGES = bundledI18n && Array.isArray(bundledI18n.languages)
+    ? bundledI18n.languages
+    : [{ code: "en", label: "English", dir: "ltr" }];
+  var TRANSLATIONS =
+    bundledI18n && bundledI18n.translations
+      ? bundledI18n.translations
+      : {};
 
   function getLang() {
     var stored = null;

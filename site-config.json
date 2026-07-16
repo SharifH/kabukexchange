@@ -79,7 +79,7 @@
   "companyLinks": [
     {
       "label": "KabuK Style Inc.",
-      "href": "https://www.kabukstyle.com",
+      "href": "https://www.kabuk.co.jp",
       "icon": "building",
       "note": "PLACEHOLDER URL"
     },
@@ -91,7 +91,7 @@
     },
     {
       "label": "KabuK Style News",
-      "href": "https://www.kabukstyle.com/news",
+      "href": "https://www.kabuk.co.jp/news",
       "icon": "newspaper",
       "note": "PLACEHOLDER URL"
     },
@@ -103,7 +103,7 @@
     },
     {
       "label": "Careers",
-      "href": "https://www.kabukstyle.com/careers",
+      "href": "https://herp.careers/v1/kabukstyle",
       "icon": "briefcase",
       "note": "PLACEHOLDER URL"
     }
