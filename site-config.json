@@ -12,28 +12,56 @@
   "apiEndpoint": "https://api.kbkx.example.com/v1/leads",
   "footerLinks": [
     {
-      "label": "Home",
-      "href": "/"
-    },
-    {
-      "label": "For Hotels",
-      "href": "/hotels/"
-    },
-    {
-      "label": "For Partners",
-      "href": "/partners/"
-    },
-    {
-      "label": "Platform",
+      "label": "Platform Overview",
       "href": "/platform/"
     },
     {
-      "label": "About Us",
-      "href": "/about/"
+      "label": "How It Works",
+      "href": "/platform/how-it-works/"
     },
     {
-      "label": "Link Your Property",
-      "href": "/link-your-property/"
+      "label": "Architecture",
+      "href": "/platform/architecture/"
+    },
+    {
+      "label": "Security & Reliability",
+      "href": "/platform/security/"
+    },
+    {
+      "label": "AI & Automation",
+      "href": "/platform/intelligence/"
+    },
+    {
+      "label": "Supply Partners",
+      "href": "/hotels/"
+    },
+    {
+      "label": "Connectivity Partners",
+      "href": "/partners/#connectivity-partners"
+    },
+    {
+      "label": "Distribution Partners",
+      "href": "/partners/#distribution-partners"
+    },
+    {
+      "label": "Developer Platform",
+      "href": "/developers/"
+    },
+    {
+      "label": "Integration Guides",
+      "href": "/developers/guides/"
+    },
+    {
+      "label": "API Overview",
+      "href": "/developers/api/"
+    },
+    {
+      "label": "Resources",
+      "href": "/resources/"
+    },
+    {
+      "label": "About KabuK Exchange",
+      "href": "/about/"
     },
     {
       "label": "Become a Partner",
@@ -90,7 +118,15 @@
     "knowledgeCenter": false,
     "events": false,
     "statusPage": false,
-    "certifications": false
+    "certifications": false,
+    "kaos": true
   },
-  "statusPageUrl": "#"
+  "statusPageUrl": "#",
+  "developerLinks": {
+    "developerDocsUrl": "/developers/guides/",
+    "apiReferenceUrl": "/developers/api/",
+    "sandboxUrl": "/become-a-partner/?interest=sandbox",
+    "changelogUrl": "/resources/#release-notes",
+    "integrationSupportUrl": "/become-a-partner/?interest=technical-integration"
+  }
 }

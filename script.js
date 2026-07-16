@@ -83,6 +83,21 @@
       a.setAttribute("rel", "noopener");
     });
 
+    // Developer and documentation destinations are edited once in site-config.json.
+    var devLinks = cfg.developerLinks || {};
+    var roleMap = {
+      "developer-docs-link": devLinks.developerDocsUrl,
+      "api-reference-link": devLinks.apiReferenceUrl,
+      "sandbox-link": devLinks.sandboxUrl,
+      "changelog-link": devLinks.changelogUrl,
+      "integration-support-link": devLinks.integrationSupportUrl
+    };
+    Object.keys(roleMap).forEach(function (role) {
+      $all("[data-role='" + role + "']").forEach(function (a) {
+        if (roleMap[role]) a.setAttribute("href", resolveHref(roleMap[role]));
+      });
+    });
+
     // Footer: KabuK Exchange site links (always text)
     renderFooterLinks("[data-footer='site']", cfg.footerLinks);
     // Footer: KabuK Style Inc. company links — text or icon variant (A/B)

@@ -394,3 +394,12 @@ Consider a framework once the site grows past a brochure:
 - **A component library and design system** shared with the product app.
 
 A reasonable migration path: keep this content, move shared header/footer into components, port `translations.js` to an i18n library (e.g. `next-intl`), and read `site-config.json` / `partners.json` at build time or from a CMS.
+
+## Approved website architecture
+
+The launch information architecture is frozen in [`WEBSITE_ARCHITECTURE_FREEZE.md`](WEBSITE_ARCHITECTURE_FREEZE.md). Future modules and activation stages are documented in [`WEBSITE_ROADMAP.md`](WEBSITE_ROADMAP.md). Structural changes should be reviewed against those documents before implementation.
+
+
+## Canonical website copy
+
+Production English copy and messaging notes are maintained in `website-copy/`.
