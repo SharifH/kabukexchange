@@ -1,0 +1,96 @@
+{
+  "_comment": "KabuK Exchange site configuration. Non-engineers can safely edit the values below. Placeholder values are marked with PLACEHOLDER — replace before going live.",
+  "adminConsoleUrl": "https://console.kbkx.example.com/login",
+  "leadRouting": {
+    "partnerEmail": "partnerships@kbkx.example.com",
+    "hotelEmail": "supply@kbkx.example.com",
+    "generalEmail": "hello@kbkx.example.com"
+  },
+  "formMode": "mailto",
+  "_footerCompanyStyleHelp": "How the KabuK Style Inc. footer column renders: 'text' (default) or 'icons' (A/B candidate — shows the service icons below).",
+  "footerCompanyStyle": "text",
+  "apiEndpoint": "https://api.kbkx.example.com/v1/leads",
+  "footerLinks": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "For Hotels",
+      "href": "/hotels/"
+    },
+    {
+      "label": "For Partners",
+      "href": "/partners/"
+    },
+    {
+      "label": "Platform",
+      "href": "/platform/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "Link Your Property",
+      "href": "/link-your-property/"
+    },
+    {
+      "label": "Become a Partner",
+      "href": "/become-a-partner/"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy/"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "/terms/"
+    }
+  ],
+  "companyLinks": [
+    {
+      "label": "KabuK Style Inc.",
+      "href": "https://www.kabukstyle.com",
+      "icon": "building",
+      "note": "PLACEHOLDER URL"
+    },
+    {
+      "label": "HafH",
+      "href": "https://www.hafh.com",
+      "icon": "bed",
+      "note": "PLACEHOLDER URL"
+    },
+    {
+      "label": "KabuK Style News",
+      "href": "https://www.kabukstyle.com/news",
+      "icon": "newspaper",
+      "note": "PLACEHOLDER URL"
+    },
+    {
+      "label": "Contact",
+      "href": "mailto:hello@kbkx.example.com",
+      "icon": "mail",
+      "note": "PLACEHOLDER EMAIL"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.kabukstyle.com/careers",
+      "icon": "briefcase",
+      "note": "PLACEHOLDER URL"
+    }
+  ],
+  "features": {
+    "partnerLogos": false,
+    "featuredProperties": false,
+    "successStories": false,
+    "networkMetrics": false,
+    "hotelPhotography": false,
+    "publicApiDocs": false,
+    "knowledgeCenter": false,
+    "events": false,
+    "statusPage": false,
+    "certifications": false
+  },
+  "statusPageUrl": "#"
+}
